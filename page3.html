@@ -1,0 +1,477 @@
+<!--Document Head-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Budget - CTRL V Space</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/bg_video.css" />
+  </head>
+  <body>
+    <nav id="nav" class="navbar navbar-expand-lg navbar-dark mb-4">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">CTRL V Space</a>
+        <div class="collapse navbar-collapse">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link text-light" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="page2.html">Targets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="page3.html">Budget</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="page4.html">Scope</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="page5.html"
+                >Opportunities & Risks</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="page6.html">About</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <!--Image-->
+        <img
+          src="Images/logo.png"
+          class="img-fluid px-5"
+          alt="logo"
+          style="width: auto; height: auto"
+        />
+      </div>
+    </nav>
+
+    <!-- Background Video -->
+    <video autoplay muted class="img-fluid" loop id="bg-video">
+      <source src="videos/FallingIntoBlackHole.mp4" type="video/mp4" />
+      Your browser does not support HTML5 video.
+    </video>
+
+    <main id="main" class="flex-fill">
+    <!--Container HOlds TExt and Carosol-->
+    <div class="container my-5 text-black">
+      <h1 class="text-warning bg-dark rounded p-1">Budget And Income</h1>
+      <div class="row">
+        <div class="col-md-7">
+          <h2 class="text-danger bg-dark rounded p-1">
+            How CTRL V Space Makes Money
+          </h2>
+          <p>
+            CTRL V Space plans to sell all the data that Kanohi Hou V.1
+            collects, both processed and unprocessed. CTRL V Space will also
+            sell usage time on the Kanohi Hou V.1 to other companies or agency’s
+            when there is down time. CTRL V Space will sell some of the design
+            technics and material science data learned in the creation of Kanohi
+            Hou V.1.
+          </p>
+
+          <!--Ok So this is Carosuol a bootstrap thing (its amazing)-->
+          <!--Esentually u Write in all the elements that u want displayed and the casosol will only display one at a time-->
+          <!--The User can click the bottins on each side to "scroll" through the added elements-->
+          <!--This requires no CSS or JAva script only bootstrap tags-->
+
+          <!--Sets up the Carousel-->
+          <!--bs-ride="carousel" means the carousel will switch continuesly without any user input-->
+          <!--bs-pause="hover" means the carousel will stop automatilly switching when then mouse pointer hovers over the carousel-->
+          <div
+            id="infoCarousel"
+            class="carousel slide col-md-12 mb-5"
+            data-bs-ride="carousel"
+            data-bs-pause="hover"
+          >
+            <!--Inner Sets the bounderys for which items go into the carousel-->
+            <div class="carousel-inner m-0">
+              <!--Carousel-item defines this Div as an elemnet that will go into the carousel-->
+              <!--Active makes this the first item displayed in the carousel-->
+              <div class="carousel-item active">
+                <div
+                  class="container px-5 bg-dark text-white rounded"
+                  style="min-height: 352px"
+                >
+                  <h3 class="text-danger mx-5">DATA</h3>
+                  <p class="mx-5">
+                    Kanohi Hou V.1 will be collecting many different types of
+                    data about the planets and moons it visits. This data can be
+                    licenced out to different organisations. Research institutes
+                    and universities are always hungry for this information.
+                    Other space agencies and Aerospace companies also value this
+                    data as it holds the information they need to plan and
+                    design future missions. Licencing the data means that CTRL V
+                    Space can generate revenue consistently as long as the data
+                    remains relevant.
+                  </p>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="container px-5 bg-dark text-white rounded"
+                  style="min-height: 352px"
+                >
+                  <h3 class="text-danger px-5">Manufacturing Technics</h3>
+                  <p class="px-5">
+                    CTRL V Space is an industry leader in design and
+                    manufacturing, these technics can again be sold or licensed
+                    of to any manufacturing company that wants it. Selling or
+                    licensing CTRL V Space’s intellectual property is another
+                    consistent and easy way to generate large profits.<br /><br /><br />
+                  </p>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="container px-5 bg-dark text-white rounded"
+                  style="min-height: 352px"
+                >
+                  <h3 class="text-danger px-5">Satellite Time</h3>
+                  <p class="px-5">
+                    Kanohi Hou V.1’s time can be rented out to interested
+                    parties willing to pay. Kanohi Hou V.1 could be used to plan
+                    future space operations for other Aerospace companies or
+                    space agencies, Kanohi Hou V.1 could be used to find landing
+                    sites for manned missions to the Moon, Mars and Venus. This
+                    is all possible thanks to the ion thruster and solar panels
+                    the Kanohi Hou V.1 is equipped with, which will provide a
+                    nearly limitless range provided Kanohi Hou V.1 stays
+                    functional. Once the missions are complete, and the profits
+                    created out way the maintenance cost and staff costs, the
+                    Kanohi Hou V.1 can continue to operate as a full-time deep
+                    space commercial satellite, the first of its kind.
+                  </p>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="container px-5 bg-dark text-white rounded"
+                  style="min-height: 352px"
+                >
+                  <h3 class="text-danger px-5">Private Investors</h3>
+                  <p class="px-5">
+                    Private investors and trust management agencies can provide
+                    funding in return for a percentage of the profits made from
+                    Kanohi Hou V.1 mission as well as a percentage of future
+                    profits made from the licensed data. Private Investors make
+                    up around 10% of CTRL V Spaces total funding annually,
+                    through this investment CTRL V Space is able increase the
+                    time and manpower we put towards R&D and manufacturing of
+                    the Kanohi Hou V.1<br /><br />
+                  </p>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="container px-5 bg-dark text-white rounded"
+                  style="min-height: 352px"
+                >
+                  <h3 class="text-danger px-5">Software</h3>
+                  <p class="px-5">
+                    CTRL V Space develops its own in-house simulation software
+                    that could be licensed out to 3 rd party entities who wish
+                    to use our simulation software. This is especially true for
+                    start-up Aerospace corporations who may not have the time or
+                    resources to develop their own. The data collected from the
+                    Kanohi Hou V.1 mission will help in refining the accuracy of
+                    our software making it more desirable.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!--These are the buttons that allow the user to click through the carousel-->
+            <!--They use the Carousels ID to determine which carousel the affect-->
+            <!--IT IS IMPORTANT THAT THE BUTTONS ARE OUTSIDE THE INNER DIV BUT STILL WITHIN THE MAIN CAROUSEL DIV OR THEY WILL BE POSITIONED WEIRD-->
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#infoCarousel"
+              data-bs-slide="prev"
+            >
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#infoCarousel"
+              data-bs-slide="next"
+            >
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+
+        <!--Image-->
+        <div class="col-md-5">
+          <img
+            src="Images/tothemoon.png"
+            class="img-fluid rounded"
+            alt="Rocket To the Moon"
+            style="width: 100%; height: auto"
+          />
+        </div>
+      </div>
+    </div>
+    <div class="container text-black my-5">
+      <div class="row">
+        <div class="col-md-12">
+          <h1 class="text-warning bg-dark rounded p-1">
+            Budget For Kanohi Hou V.1
+          </h1>
+        </div>
+        <div class="col-md-7">
+          <p>
+            Space is a notoriously expensive place visit especially when you
+            plan to travel the solar system, CTRL V Space has made great strides
+            in reducing the cost of the Kanohi Hou V.1 mission. R&D and the
+            launch make up the majority of the cost of any satellite launch.
+            Reducing the weight of Kanohi Hou V.1 is very important in reducing
+            the cost of the mission as the launch rocket can be smaller and
+            carry less fuel, which are large contributors to the cost.
+          </p>
+          <p>
+            The budget for the Kanohi Hou V.1 mission is set at 1.6 billion
+            dollars total.
+          </p>
+          <p>
+            This is a significant decrease over other projects especially
+            considering the missions scope.
+          </p>
+        </div>
+        <div class="col-md-5">
+          <img
+            src="Images/LaunchCosts.png"
+            class="img-fluid rounded"
+            alt="Launch Cost Diagram"
+            style="width: 100%; height: auto"
+          />
+        </div>
+
+        <div class="col-md-7">
+          <h2 class="text-warning bg-dark rounded p-1">Costs</h2>
+          <div class="row">
+            <div class="col-md-6">
+              <!--Cool little list-->
+              <!--Uses 2 divs in a row tag and sets the second to text-end so there is the big gap between them-->
+              <ul>
+                <li>R&D –</li>
+                <li>LV –</li>
+                <li>Ground Operations -</li>
+                <li>Trajectory -</li>
+                <li>Scientific Payload -</li>
+                <li>Insurance -</li>
+                <li>Contingency -</li>
+                <li>Advertising -</li>
+              </ul>
+              <h4>Total</h4>
+            </div>
+            <div class="col-md-6 text-end">
+              <!--Bootsrap tag list-unstyled removes the bulit point but keeps the list padding-->
+              <ul class="list-unstyled">
+                <li>700 Million</li>
+                <li>300 Million</li>
+                <li>200 Million</li>
+                <li>100 Million</li>
+                <li>100 Million</li>
+                <li>100 Million</li>
+                <li>50 Million</li>
+                <li>50 Million</li>
+              </ul>
+              <h4>1.6 Billion Dollars</h4>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <p>
+            As shown in the image above The Price Of Aerospace Launchs has been
+            decressing over the years.
+          </p>
+        </div>
+
+        <!--This is another carousel-->
+        <!--I wont repeat myself but it works the same way as the first one but has a different ID-->
+        <div
+          id="infoCarousel_2"
+          class="carousel slide col-md-12 mt-5"
+          data-bs-ride="carousel"
+          data-bs-pause="hover"
+        >
+          <div class="carousel-inner m-0">
+            <div class="carousel-item active">
+              <div
+                class="container py-5 px-5 bg-dark text-white rounded"
+                style="min-height: 300px"
+              >
+                <h3 class="text-danger mx-5 px-5">
+                  Satellite Development / R&D
+                </h3>
+                <p class="mx-5 px-5">
+                  Developing and testing the satellite is the most expensive
+                  part of the Kanohi Hou V.1 mission, Development and testing
+                  will eat up 700 million dollars of the budget. this will cover
+                  the design, testing, manufacturing and equipment integration
+                  of the Kanohi Hou V.1’s scientific equipment.
+                </p>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div
+                class="container py-5 px-5 bg-dark text-white rounded"
+                style="min-height: 300px"
+              >
+                <h3 class="text-danger mx-5 px-5">Launch Vehicle</h3>
+                <p class="mx-5 px-5">
+                  The launch vehicle will need to be large for a mission of this
+                  scope, 300 million dollars has been assigned to Rocket Lab to
+                  use one of their rockets. This will cover the use, fuel,
+                  salaries and integration process between the Kanohi Hou V.1
+                  and the launch vehicle.
+                </p>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div
+                class="container py-5 px-5 bg-dark text-white rounded"
+                style="min-height: 300px"
+              >
+                <h3 class="text-danger mx-5 px-5">
+                  Ground Control / Operations
+                </h3>
+                <p class="mx-5 px-5">
+                  Communicating with Kanohi Hou V.1 while it’s carrying out the
+                  missions in critical to the mission’s success, so is the staff
+                  that will manage, design and monitor Kanohi Hou V.1 while it
+                  travels through space. We have set aside 200 million dollars
+                  for communications equipment, data handling, mission support
+                  staff, tracking stations and mission critical staff.
+                </p>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div
+                class="container py-5 px-5 bg-dark text-white rounded"
+                style="min-height: 300px"
+              >
+                <h3 class="text-danger mx-5 px-5">Trajectory Adjustments</h3>
+                <p class="mx-5 px-5">
+                  Kanohi Hou V.1 will be traveling to all the planets in our
+                  local solar system, to achieve this in a timely manner gravity
+                  assist will be required. Predicting Kanohi Hou V.1 course
+                  accurately is very important and must be done multiple times
+                  throughout the mission to ensure accuracy. CTRL V Space has
+                  the software but renting hardware and staff to perform the
+                  calculations will cost 50 million dollars over the course of
+                  the mission. An additional 50 million dollars has been
+                  dedicated to dealing with failures and changes in mission
+                  design or anomalies.
+                </p>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div
+                class="container py-5 px-5 bg-dark text-white rounded"
+                style="min-height: 300px"
+              >
+                <h3 class="text-danger mx-5 px-5">
+                  Scientific Research / Payload Operations
+                </h3>
+                <p class="mx-5 px-5">
+                  100 million has been dedicated to data transmission, data
+                  analysis and redundancy protocols. 50 million for scientific
+                  research equipment and detection hardware as well as a team of
+                  data analysist who will process the data. The other 50 million
+                  dollars will be used to ensure redundancy on Kanohi Hou V.1’s
+                  scientific equipment in case on failures as well as standby
+                  engineers.
+                </p>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div
+                class="container py-5 px-5 bg-dark text-white rounded"
+                style="min-height: 300px"
+              >
+                <h3 class="text-danger mx-5 px-5">
+                  Contingency / Overrun / Insurance Fund
+                </h3>
+                <p class="mx-5 px-5">
+                  Space missions, even when well-planned still have high failure
+                  rates and unforeseen costs, 50 million dollars has been set
+                  aside for potential issues, this can be increased by investor
+                  funds. Insurance on Kanohi Hou V.1 is 10% the cost of the
+                  satellite for orbital and 3 rd party coverage, Kanohi Hou V.1
+                  costs 700 million. Launch insurance costs 10% of the launch
+                  vehicles total cost, the launch vehicle costs 300 million. 100
+                  million dollars has been allocated to the total coverage of
+                  the Kanohi Hou V.1 mission to protect CTRL V Space, its
+                  investors and partners.
+                </p>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div
+                class="container py-5 px-5 bg-dark text-white rounded"
+                style="min-height: 300px"
+              >
+                <h3 class="text-danger mx-5 px-5">
+                  Partnerships and Advertising
+                </h3>
+                <p class="mx-5 px-5">
+                  CTRL V Space has assigned 50 million dollars to acquiring new
+                  partners and investors on the Kanohi Hou V.1 mission. CTRL V
+                  Space will achieve this by advertising and informing the
+                  Aerospace community of the mission’s existence and goals. This
+                  will help to bring in more funds and knowledge into the
+                  project.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!--Buttons for second carousel-->
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#infoCarousel_2"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#infoCarousel_2"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+    </main>
+
+    <!--DAS Footer-->
+    <footer id="foot" class="bg-dark text-white text-center p-3 mt-5">
+      &copy; 2025 CTRL V Space | All rights reserved.
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="java/java.js"></script>
+  </body>
+</html>

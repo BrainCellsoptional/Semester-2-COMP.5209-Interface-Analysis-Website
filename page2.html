@@ -1,0 +1,283 @@
+<!--Document Head-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Targets - CTRL V Space</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/flip_card.css" />
+    <link rel="stylesheet" href="css/bg_video.css" />
+  </head>
+  <body>
+    <nav id="nav" class="navbar navbar-expand-lg navbar-dark mb-4">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">CTRL V Space</a>
+        <div class="collapse navbar-collapse">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link text-light" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="page2.html">Targets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="page3.html">Budget</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="page4.html">Scope</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="page5.html"
+                >Opportunities & Risks</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="page6.html">About</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <!--Cheeky Image-->
+        <img
+          src="Images/logo.png"
+          class="img-fluid px-5"
+          alt="logo"
+          style="width: auto; height: auto"
+        />
+      </div>
+    </nav>
+
+    <!-- Background Video -->
+    <video autoplay muted loop class="img-fluid" id="bg-video">
+      <source src="videos/sky.webm" type="video/webm" />
+      Your browser does not support HTML5 video.
+    </video>
+
+    <main id="main" class="flex-fill">
+    <!--First COntainer Is mostly text with 1 Image-->
+    <!--All the Text is in one col-md-6 soit stays left of the image-->
+    <div class="container my-5 text-black">
+      <h1 class="text-warning bg-dark rounded p-1">Targets</h1>
+      <div class="row">
+        <div class="col-md-6">
+          <p>
+            Kanohi Hou V.1 mission is aimed at industry players and interested
+            adjacent company’s, this includes spacy agencies, universities/
+            Research institutes, commercial mining companies, Aerospace
+            companies, Private investors and manufacturing companies.
+          </p>
+          <div class="col-md-12">
+            <p>
+              <span class="h4 text-danger">Space Agencies</span>
+              like NASA, ESA, and NZSA have more funding than CTRL V Space and
+              often collaborate with private companies to expedite
+              missions—e.g., Kanohi Hou V.1 could scout out landing locations
+              for future Lunar, Mars, and Venus missions. Space agencies also
+              have the infrastructure to support long-term space exploration.
+            </p>
+            <p>
+              <span class="h4 text-danger"
+                >Universities and other research institutes
+              </span>
+              often need specialised instruments to collect specific data while
+              not being able to launch these instruments themselves, CTRL V
+              Space can provide the data they need or allow them to instal
+              specialized equipment on Kanohi Hou V.1.
+            </p>
+            <p>
+              <span class="h4 text-danger">Mining Companies</span>
+              will need survey data on where they should mine. Kanohi Hou V.1
+              will be able to collect this information. It will also have time
+              in-between planetary observations to potentially check nearby
+              asteroids that could later be mined.
+            </p>
+
+            <p>
+              <span class="h4 text-danger">Aerospace Companies</span>
+              may seek partnerships with CTRL V Space to co-op missions, collect
+              data together, and design parts in collaboration. The knowledge
+              gained from designing Kanohi Hou V.1 can be sold to other
+              aerospace companies.
+            </p>
+
+            <p>
+              <span class="h4 text-danger">Private Investors</span>
+              who want to fund industry-leading space exploration missions will
+              receive a sizeable return on investment should the mission
+              succeed.
+            </p>
+
+            <p>
+              <span class="h4 text-danger">Manufacturing Companies</span>
+              may be interested in the materials and manufacturing techniques
+              developed during the construction of Kanohi Hou V.1 and all its
+              parts. Manufacturers can also use our satellite to test their
+              latest technology if they provide funding.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <!--Image-->
+          <img
+            src="Images/solar_system.png"
+            class="img-fluid rounded-pill"
+            alt="Solar System"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!--This Container Holds the cool card flips-->
+    <!--When the User clicks the card it does a 3d flip and revals information on the back-->
+    <!--I use this alot cause its simple and real neat so ill explamin it here-->
+    <!--This is a not a BootStrap Thing although they have one of their own it wasnt working correctly so i used a pure css version-->
+    <!--I Use Prettier to Format my code because without it its almost impossible to read-->
+    <div class="container my-5 text-black">
+      <div class="row">
+        <div class="col-md-12">
+          <h2 class="text-warning bg-dark rounded p-1">Compitition</h2>
+        </div>
+
+        <!--This Holds the Card-->
+        <div class="col-md-12 mb-2">
+          <!--It has a built in toggle comand Triggers when the user clicks the object-->
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <!--This is the DIV that stores all the text and info that goes in the card-->
+            <div class="flip-card-inner">
+              <!--This Is the Front Facing whatever, in this case its an image but it can be anything-->
+              <div class="flip-card-front">
+                <img src="Images/SpinLaunch.png" alt="Spin Launch Projectile" />
+              </div>
+
+              <!--This Div holds the BAck of the card, In this Case Its text-->
+              <div class="flip-card-back p-5">
+                <h4 class="text-danger bg-dark rounded">Spin Launch</h4>
+                <p>
+                  Spin Launch is an American Aerospace start up founded in 2014,
+                  Spin launch focuses reducing the cost of KG sent into orbit.
+                  Spin launch achieves this by forgoing the old ways of a
+                  multistage rocket in favour of spinning a small rocket with an
+                  attached payload at up to 7,500 km/h before firing it into the
+                  upper stratosphere where the small rocket can be turned on to
+                  achieve its final orbit. Spin launch hopes to use this new
+                  innovative launch method to reduce launch costs by 2000%. Spin
+                  launch currently has design limitations which limit its use,
+                  the size of the payload is heavily restricted to a size and
+                  weight that will fit within their launch vessel.
+                </p>
+                <p>
+                  Spin Launch is a direct manufacturing competitor of CTRL V
+                  Space in terms of Manufacturing techniques and material
+                  science. Spin Launch has been one of the leading innovators of
+                  3D printed rocket parts and 3D printed carbon fibre
+                  components, Spin launch has also been developing several high
+                  strength materials with high thermal capabilities necessary
+                  for reliable, long term space operation.
+                </p>
+                <p>
+                  CTRL V Spaces R&D division is proud to show the great leaps we
+                  have made in the material science department, in particular
+                  the creation of several materials used to construct the hull
+                  of Kanohi Hou V.1 which will be more than suitable to the
+                  extreme conditions of space exploration including, high
+                  rigidity, high thermal dissipation, strong tensile strengths,
+                  light weight and easy manufacturing. CTRL V Space has also
+                  developed and large metal 3D printer to cut down on
+                  manufacturing times and lighten the weight of our payloads.
+                </p>
+                <!--Lots of closing Divs-->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--And it repeats beacuase im using Bottstraps Grid Sytem to place the Cards-->
+        <!--If i was doingthis in Python it would be less than 30 lines of code with a dictonary holding the information but HTML Just be Like this i guess-->
+        <div class="col-md-12 mb-2">
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <img src="Images/SpaceXcar.png" alt="Tesla In Space" />
+              </div>
+              <div class="flip-card-back p-5">
+                <h4 class="text-primary">Space X</h4>
+                <p>
+                  Space X has been a massive success in the recent Aerospace
+                  renaissance. Space X is both a payload and launch vehicle
+                  manufacturer. Space X has many successful missions in recent
+                  years and continues to progress in its quest to uncover the
+                  secrets of the stars and put a man on Mars.
+                </p>
+                <p>
+                  Space X has made great strides in its pursuit to lower the
+                  cost of space exploration. Space X has designed, tested, and
+                  used reusable rockets, 3D constructed rocket nozzles,
+                  lightweight steel and aluminium rocket housings, and most
+                  famously Space X’s Starlink program.
+                </p>
+                <p>
+                  CTRL V Space doesn’t have the resources or funding that Space
+                  X has; to compete with Space X, CTRL V Space must narrow its
+                  focus onto only the design and manufacturing of its
+                  satellites, ensuring they are the best in the industry.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-12 mb-2">
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <img src="Images/NASA.png" alt="Nasa Logo" />
+              </div>
+              <div class="flip-card-back p-5">
+                <h4 class="text-success">NASA</h4>
+                <p>
+                  NASA is the last of the old guard in the Aerospace industry
+                  and has many great achievements and lots of experience under
+                  its belt, most notably the Apollo 11 mission where NASA was
+                  the first to put men on the moon. NASA is an American
+                  government agency, responsible for science and technology
+                  related to air and space, founded in 1957 after the Soviet
+                  Union launched the Sputnik satellite.
+                </p>
+                <p>
+                  NASA has been responsible for many ground-breaking
+                  achievements in the Aerospace industry, including massive
+                  leaps in material science, manufacturing techniques, network
+                  communications, rocket propulsion, space suit design,
+                  detection equipment, solar panels, launch procedures, and the
+                  software that accompanies space travel.
+                </p>
+                <p>
+                  CTRL V Space is honoured to compete with such a distinguished
+                  competitor and aims to outdo NASA in satellite design,
+                  focusing on imaging and data collection. In recent years NASA
+                  has shifted its focus to more large-scale projects like
+                  putting men back on the moon and the James Webb Space
+                  Telescope, which means CTRL V Space can focus on the local
+                  system and maybe support future NASA projects such as their
+                  planned Lunar, Mars, and Venus operations.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </main>
+    
+    <!--Lee Foota-->
+    <footer id="foot" class="bg-dark text-white text-center p-3 mt-5">
+      &copy; 2025 CTRL V Space | All rights reserved.
+    </footer>
+
+    <script src="java/java.js"></script>
+  </body>
+</html>
